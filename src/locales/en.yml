@@ -1,6 +1,6 @@
-name: Read Frog
-extName: Read Frog - Open Source Immersive Translate
-extDescription: Read Frog is an open source browser extension designed to help you learn languages deeply from any website.
+name: Kaeru
+extName: Kaeru - Japanese Immersive Reader
+extDescription: Kaeru is an open source browser extension that turns any Japanese webpage into an interactive reading experience with furigana, word cards, and sentence mining.
 uninstallSurveyUrl: https://tally.so/r/nPK6Ob
 contextMenu:
   translate: Translate

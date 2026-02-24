@@ -41,7 +41,7 @@ export default defineConfig({
     ...(browser === 'firefox' && {
       browser_specific_settings: {
         gecko: {
-          id: 'extension@readfrog.app',
+          id: 'extension@kaeru.app',
           strict_min_version: '109.0',
         },
       },
